@@ -1,42 +1,28 @@
-# Tumble-POP Game
+<p><img src=".github/banner.svg" width="100%" alt="Tumble Pop: vacuum up ghosts, then fire them at their friends"></p>
 
-## About
-A 2D platformer where you suck up enemies with a vacuum gun. Move through levels, avoid enemies, and capture them all to win.
+A remake of the arcade platformer in C++ and SFML, and one of my first real games. Two heroes, two levels, four kinds of enemy.
 
-## How to Compile
+| Key | Action |
+|---|---|
+| <kbd>A</kbd> <kbd>D</kbd> | move |
+| <kbd>W</kbd> / <kbd>S</kbd> | jump / drop down |
+| <kbd>Space</kbd> + direction | vacuum |
+| <kbd>K</kbd> | fire what you caught |
+
+**Green** runs faster. **Yellow** reaches further.
+
+## Run it
+
+The game loads its art from `Data/Assets/`, so copy it there first.
+
 ```bash
+git clone https://github.com/ayan-2007/PFproject.git
+cd PFproject
+mkdir -p Data/Assets
+cp *.png *.jpg *.ttf Data/Assets/
+cp mus.ogg Data/Assets/bgmusic.ogg
 g++ tumblepop.cpp -o tumblepop -lsfml-graphics -lsfml-window -lsfml-system -lsfml-audio
+./tumblepop
 ```
 
-## Controls
-- **A/←** - Move left
-- **D/→** - Move right
-- **W/↑** - Jump
-- **Space** - Use vacuum (hold)
-- **K** - Shoot captured enemy
-- **Escape** - Quit game
-
-## How to Play
-1. Choose your character at the start
-2. Move through the level using the controls
-3. Suck up enemies with Space (must be close)
-4. Avoid touching enemies - you lose 1 life
-5. Collect power-ups that appear when enemies are captured
-6. Complete Level 1 to unlock Level 2
-7. Try to finish quickly for bonus points
-
-## Game Features
-- Two playable characters (Green = faster, Yellow = longer range)
-- Two levels with different layouts
-- Four enemy types (Ghost, Skeleton, Chelnov, Invisible)
-- Power-ups: Speed boost, Extra life, Better vacuum
-- Shooting captured enemies at other enemies
-- Lives system - game over at 0 lives
-
-## Tips
-- Jump on platforms to reach enemies
-- Shoot captured enemies to hit others from a distance
-- Drop through platforms with S key
-- Complete levels fast for bonus points
-
-Enjoy the game!
+<sub>Made for learning. Tumble Pop belongs to Data East.</sub>
